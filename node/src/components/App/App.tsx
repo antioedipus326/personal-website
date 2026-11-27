@@ -56,10 +56,14 @@ function App(): React.JSX.Element {
           <Work title="At 40, an invaluable Belle Isle Marsh awaits needed boost" href="https://winthroppilot.com/2026/11/09/at-40-an-invaluable-belle-isle-marsh-awaits-needed-boost/">(Nov. 2026) Winthrop Pilot.</Work>
           <Work title="Town planners hold last public session on Heights Business District plan" href="https://yourarlington.com/2026/11/heights-business-district-plan-110526/">(Nov. 2026) YourArlington.</Work>
           <Work title="48 Students Enroll in Delta Engineering, Classes to Begin in Temporary Facilities (one-page sample)" href="./pdf/pdf-1.pdf">(August 2026) In Kyiv, Ukraine, Delta Engineering is a new undergrad engineering program teaching human-centered design. </Work>       
-          <Work title="Delta Engineering Presents to Deans at Kyiv School of Economics, Application Period Opens (one-page sample)" href="./pdf/pdf-2.pdf">(July 2026) </Work>
-          <Work title="KSE Partner-Student Visits Olin College and Heralds the Launch of Delta Engineering (one-page sample)" href="./pdf/pdf-3.pdf">(June 2026) </Work>          
+          {/* <Work title="Delta Engineering Presents to Deans at Kyiv School of Economics, Application Period Opens (one-page sample)" href="./pdf/pdf-2.pdf">(July 2026) </Work>
+          <Work title="KSE Partner-Student Visits Olin College and Heralds the Launch of Delta Engineering (one-page sample)" href="./pdf/pdf-3.pdf">(June 2026) </Work>           */}
           <Work title="Buying Pains" href="https://www.buyingpains.org">(2022) An informational feature story about textile contact dermatitis. People with this condition struggle to get useful information about materials and chemicals in clothing.</Work>
 
+          <Typography component="h3" variant="h3">Broadcast Media</Typography>
+          <Work title="The Joy and Strain of Families and Holidays" href="https://youtu.be/yW0jed7lNbM">(Nov. 2026) Arlington Community Media, Inc.</Work>
+          <Work title="Home Investigations: Arlington's Gas Leak Problem" href="https://youtu.be/MYnM37kQ0IQ">(Nov. 2026) Arlington Community Media, Inc.</Work>
+ 
           <Typography component="h3" variant="h3">Podcasts</Typography>
           <Work title="Healthcare Interoperability" href="https://podcasts.apple.com/us/podcast/8-healthcare-interoperability-part-1-russ-leftwich/id1495197740?i=1000472504350"> (2020) Data Points Podcast. A conversation with healthcare interoperability expert Dr. Russell Leftwich. From a podcast about InterSystems technology hosted by Derek Robinson.</Work>
 
