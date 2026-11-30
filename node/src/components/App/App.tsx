@@ -53,6 +53,7 @@ function App(): React.JSX.Element {
           />
 
           <Typography component="h3" variant="h3">Journalism &amp; Reporting</Typography>
+          <Work title="After a year of hearings, Pleasant St. homeowners win OK from Historic Districts Commission" href="https://yourarlington.com/2026/11/historic-districts-commission-112826/">(Nov. 2026) YourArlington. </Work>       
           <Work title="At 40, an invaluable Belle Isle Marsh awaits needed boost" href="https://winthroppilot.com/2026/11/09/at-40-an-invaluable-belle-isle-marsh-awaits-needed-boost/">(Nov. 2026) Winthrop Pilot.</Work>
           <Work title="Town planners hold last public session on Heights Business District plan" href="https://yourarlington.com/2026/11/heights-business-district-plan-110526/">(Nov. 2026) YourArlington.</Work>
           <Work title="48 Students Enroll in Delta Engineering, Classes to Begin in Temporary Facilities (one-page sample)" href="./pdf/pdf-1.pdf">(August 2026) In Kyiv, Ukraine, Delta Engineering is a new undergrad engineering program teaching human-centered design. </Work>       
