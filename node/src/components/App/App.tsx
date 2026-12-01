@@ -70,10 +70,10 @@ function App(): React.JSX.Element {
 
           <Typography component="h3" variant="h3">Ethnography</Typography>
           <Work title="Ghost Story Hunters" >(2023) A short story about an out-of-service textile mill. Published in a collection of spooky short stories by ethnographers. Co-authored with Dr. Caitrin Lynch. From <ExternalLink href="https://punctumbooks.com/catalog/10.53288/0361.1.00">Living with Monsters: Ethnographic Fiction about Real Monsters</ExternalLink>.</Work>
+          <Work title="Genre Repertoires in a Changing Industry: Documentation in a New England Textile Mill">(Mar 1, 2018) <ExternalLink href="https://americanethnologist.org/meetings/spring-conference/aes-2018-resemblance/">American Ethnological Society Spring Conference</ExternalLink>.</Work>
           
           <Typography component="h3" variant="h3">Education Research</Typography>
           <Work title="Learning Happens Everywhere: An Emergent Narrative of Experiential Learning" >(Nov 1, 2018) American Society for Engineering Education, <ExternalLink href="https://www.aee.org/seer">Symposium of Experiential Education Research</ExternalLink>.</Work>
-          <Work title="Genre Repertoires in a Changing Industry: Documentation in a New England Textile Mill">(Mar 1, 2018) <ExternalLink href="https://americanethnologist.org/meetings/spring-conference/aes-2018-resemblance/">American Ethnological Society Spring Conference</ExternalLink>.</Work>
 
           <Box
             sx={{
