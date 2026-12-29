@@ -53,6 +53,7 @@ function App(): React.JSX.Element {
           />
 
           <Typography component="h3" variant="h3">Journalism &amp; Reporting</Typography>
+          <Work title="The Story Behind Relisten.net" href="https://adambcoppola.substack.com/p/the-story-behind-relistennet">(Dec. 2026) Story Behind the Site. </Work>       
           <Work title="Plan for 5-unit condo gets Redevelopment Board OK" href="https://yourarlington.com/2026/12/28-forest-condos-121426/">(Dec. 2026) YourArlington. </Work>       
           <Work title="After a year of hearings, Pleasant St. homeowners win OK from Historic Districts Commission" href="https://yourarlington.com/2026/11/historic-districts-commission-112826/">(Nov. 2026) YourArlington. </Work>       
           <Work title="At 40, an invaluable Belle Isle Marsh awaits needed boost" href="https://winthroppilot.com/2026/11/09/at-40-an-invaluable-belle-isle-marsh-awaits-needed-boost/">(Nov. 2026) Winthrop Pilot.</Work>
